@@ -1,0 +1,87 @@
+# Week 5 Business Analytics Case Study
+
+## AnalystLab Africa Data Analytics Internship
+
+### Project Overview
+
+This project analyzes customer churn using the Telco Customer Churn Dataset. The objective is to identify the factors that influence customer churn and provide actionable recommendations to improve customer retention.
+
+---
+
+## Business Problem
+
+Customer churn reduces company revenue and increases customer acquisition costs. This project investigates the main drivers of churn and suggests strategies to retain customers.
+
+---
+
+## Dataset
+
+Telco Customer Churn Dataset
+
+The dataset contains:
+
+- Customer demographics
+- Services subscribed
+- Contract information
+- Billing information
+- Customer churn status
+
+---
+
+## Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+---
+
+## Project Workflow
+
+1. Data Loading
+2. Data Cleaning
+3. Exploratory Data Analysis
+4. Visualization
+5. Business Insights
+6. Recommendations
+
+---
+
+## Key Findings
+
+- Month-to-month contracts had the highest churn.
+- Customers with short tenure churned more frequently.
+- Higher monthly charges were associated with higher churn.
+- Fiber optic customers experienced higher churn rates.
+
+---
+
+## Recommendations
+
+- Encourage long-term contracts.
+- Introduce customer loyalty programs.
+- Improve onboarding for new customers.
+- Review Fiber Optic customer experience.
+- Develop predictive churn monitoring.
+
+---
+
+## Repository Structure
+
+- data/
+- notebooks/
+- reports/
+- presentation/
+- images/
+- src/
+
+---
+
+## Author
+
+Malerato Mofokeng
+
+AnalystLab Africa Data Analytics Internship
